@@ -3,6 +3,8 @@
 Secretary is a personal assistant with a Gradio interface. Give it a task and
 success criteria, follow its live to-do list, and review its results.
 
+[Try Secretary on Hugging Face Spaces](https://huggingface.co/spaces/yyySoSerious/secretary)
+
 ## Requirements
 
 - Python 3.12+, [uv](https://docs.astral.sh/uv/), and Node.js (`npx`)
